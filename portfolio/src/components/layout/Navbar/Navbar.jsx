@@ -420,8 +420,10 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               className={[
-                'btn-base btn-secondary btn-sm glass-nav',
-                'hover:-translate-y-0.5 hover:bg-primary/10 hover:shadow-glow-primary',
+                'inline-flex items-center justify-center px-7 py-2.5 rounded-full',
+                'bg-[#06101e]/60 backdrop-blur-md border border-white/12',
+                'font-body text-sm font-medium text-text-primary tracking-wide',
+                'hover:-translate-y-0.5 hover:border-primary/50 hover:text-primary hover:bg-primary/10 hover:shadow-glow-primary',
                 'transition-all duration-200',
               ].join(' ')}
               aria-label="View resume"

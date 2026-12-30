@@ -26,7 +26,7 @@ export const SOCIAL_LINKS = [
   {
     id:        'github',
     label:     'GitHub',
-    href:      'https://github.com/abhijeet-kushwaha',
+    href:      'https://github.com/abhi-9651',
     icon:      FiGithub,
     ariaLabel: "Visit Abhijeet's GitHub profile",
     external:  true,
@@ -34,7 +34,7 @@ export const SOCIAL_LINKS = [
   {
     id:        'linkedin',
     label:     'LinkedIn',
-    href:      'https://www.linkedin.com/in/abhijeet-kushwaha-876454330/',
+    href:      'https://www.linkedin.com/in/abhi831866',
     icon:      FiLinkedin,
     ariaLabel: 'Connect with Abhijeet on LinkedIn',
     external:  true,
@@ -42,7 +42,7 @@ export const SOCIAL_LINKS = [
   {
     id:        'email',
     label:     'Email',
-    href:      'mailto:kushwahaabhijeet2508@gmail.com',
+    href:      'mailto:abhijeetkushwaha8318@gmail.com',
     icon:      FiMail,
     ariaLabel: 'Send Abhijeet an email',
     external:  false,
@@ -63,8 +63,8 @@ export const CONTACT_INFO = [
   {
     type:  'email',
     label: 'Email',
-    value: 'kushwahaabhijeet2508@gmail.com',
-    href:  'mailto:kushwahaabhijeet2508@gmail.com',
+    value: 'abhijeetkushwaha8318@gmail.com',
+    href:  'mailto:abhijeetkushwaha8318@gmail.com',
   },
   {
     type:  'location',

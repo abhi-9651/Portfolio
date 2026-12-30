@@ -10,9 +10,10 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  SiReact, SiNextdotjs, SiJavascript, SiTypescript, SiNodedotjs, 
-  SiExpress, SiMongodb, SiTailwindcss, SiGreensock, SiFramer, 
-  SiGit, SiGithub 
+  SiReact, SiNextdotjs, SiJavascript, SiNodedotjs, 
+  SiExpress, SiTailwindcss, SiVite, SiC, SiCplusplus,
+  SiHtml5, SiCss, SiOpenjdk, SiMysql, SiPostgresql,
+  SiRedis, SiFastapi, SiGit, SiGithub 
 } from 'react-icons/si';
 
 import { Container, SectionTitle, GlassCard } from '../../ui';
@@ -40,10 +41,13 @@ export default function Skills() {
   // Find simple icons if available, otherwise just use a default bullet.
   const getTechIcon = (name) => {
     const map = {
-      'React': SiReact, 'Next.js': SiNextdotjs, 'JavaScript': SiJavascript,
-      'TypeScript': SiTypescript, 'Node.js': SiNodedotjs, 'Express': SiExpress,
-      'MongoDB': SiMongodb, 'Tailwind CSS': SiTailwindcss, 'GSAP': SiGreensock,
-      'Framer Motion': SiFramer, 'Git': SiGit, 'GitHub': SiGithub,
+      'React.js': SiReact, 'React Native': SiReact, 'Next.js': SiNextdotjs,
+      'JavaScript': SiJavascript, 'C': SiC, 'C++': SiCplusplus,
+      'HTML5': SiHtml5, 'CSS3': SiCss, 'Java (Basic)': SiOpenjdk,
+      'Node.js': SiNodedotjs, 'Express.js': SiExpress, 'FastAPI': SiFastapi,
+      'Tailwind CSS': SiTailwindcss, 'Vite': SiVite,
+      'MySQL': SiMysql, 'PostgreSQL': SiPostgresql, 'Redis': SiRedis,
+      'Git': SiGit, 'GitHub': SiGithub,
     };
     return map[name] || null;
   };

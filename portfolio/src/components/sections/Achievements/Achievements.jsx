@@ -11,7 +11,7 @@
 
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { FiAward, FiCpu, FiTarget } from 'react-icons/fi';
+import { FiAward, FiBriefcase, FiCpu, FiExternalLink, FiTarget } from 'react-icons/fi';
 
 import { Container, SectionTitle, GlassCard, Badge } from '../../ui';
 import { ACHIEVEMENTS } from '../../../constants/config';
@@ -22,6 +22,7 @@ const ICON_MAP = {
   certification: FiAward,
   contest:       FiTarget,
   award:         FiAward,
+  experience:    FiBriefcase,
 };
 
 /* ── TIMELINE ROW SUB-COMPONENT ──────────────────────────────────── */
@@ -66,6 +67,16 @@ function TimelineRow({ item, index }) {
               <p className="font-body text-base text-text-secondary leading-relaxed mt-5">
                 {item.description}
               </p>
+              {item.link && (
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 font-mono text-xs text-primary hover:underline mt-4 uppercase tracking-wider"
+                >
+                  View Profile <FiExternalLink className="text-xs" />
+                </a>
+              )}
             </div>
           </GlassCard>
         )}
@@ -93,6 +104,16 @@ function TimelineRow({ item, index }) {
               <p className="font-body text-base text-text-secondary leading-relaxed mt-5">
                 {item.description}
               </p>
+              {item.link && (
+                <a
+                  href={item.link}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 font-mono text-xs text-primary hover:underline mt-4 uppercase tracking-wider"
+                >
+                  View Profile <FiExternalLink className="text-xs" />
+                </a>
+              )}
             </div>
           </GlassCard>
         )}
@@ -125,7 +146,7 @@ export default function Achievements() {
         <SectionTitle
           label="Mission Records"
           title="Achievements & Milestones"
-          subtitle="Explore key certifications, hackathon selections, and competitive programming highlights."
+          subtitle="Experience, hackathon milestones, competitive programming stats, and leadership highlights."
           align="center"
           showLine={true}
         />

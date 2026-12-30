@@ -203,15 +203,15 @@ export default function Contact() {
             {/* Premium Contact Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
               {[
-                { icon: FiMail, label: "Email", value: "abhijeet@example.com" },
-                { icon: FiMapPin, label: "Location", value: "Remote / India" },
+                { icon: FiMail, label: "Email", value: SITE_CONFIG.email },
+                { icon: FiMapPin, label: "Location", value: "Gorakhpur, India" },
                 { icon: FiCheckCircle, label: "Availability", value: "Open to Work" },
                 { icon: FiTerminal, label: "Response", value: "< 24 Hours" }
               ].map((card, i) => (
                 <div key={i} className="p-4 rounded-xl bg-surface/20 border border-border-primary/30 hover:border-primary/50 hover:bg-primary/5 transition-all duration-300 group cursor-default">
                   <card.icon className="text-xl text-primary/70 group-hover:text-primary mb-3" />
                   <div className="font-mono text-[10px] text-text-disabled uppercase tracking-widest mb-1">{card.label}</div>
-                  <div className="font-display text-sm font-bold text-text-primary">{card.value}</div>
+                  <div className="font-display text-sm font-bold text-text-primary break-all">{card.value}</div>
                 </div>
               ))}
             </div>

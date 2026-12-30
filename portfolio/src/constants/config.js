@@ -28,14 +28,18 @@ export const SITE_CONFIG = {
 
   // Education
   college:     'MMMUT',                                  /* Madan Mohan Malaviya University of Technology */
-  collegeFull: 'Madan Mohan Malaviya University of Technology',
-  degree:      'B.Tech Computer Science & Engineering',
-  graduationYear: '2026',
+  collegeFull: 'Madan Mohan Malaviya University of Technology, Gorakhpur',
+  degree:      'B.Tech, Computer Science and Engineering',
+  cgpa:        '8.55',
+  graduationYear: '2028',
 
   // Contact
-  email:       'kushwahaabhijeet2508@gmail.com',
-  github:      'https://github.com/abhijeet-kushwaha',
-  linkedin:    'https://linkedin.com/in/abhijeet-kushwaha',
+  email:       'abhijeetkushwaha8318@gmail.com',
+  collegeEmail:'2024021301@mmmut.ac.in',
+  github:      'https://github.com/abhi-9651',
+  linkedin:    'https://www.linkedin.com/in/abhi831866',
+  leetcode:    'https://leetcode.com/u/Abhi9651/',
+  codechef:    'https://www.codechef.com/users/abhi9651',
   resume:      resumePdf,
 
   // Copyright
@@ -131,25 +135,25 @@ export const ABOUT_QUICK_FACTS = [
   {
     id:    'graduation',
     label: 'Graduation',
-    value: '2026',
+    value: '2028',
     icon:  'calendar',
   },
   {
     id:    'location',
     label: 'Location',
-    value: 'India',
+    value: 'Gorakhpur, India',
     icon:  'map-pin',
   },
   {
     id:    'interests',
     label: 'Interests',
-    value: 'UI/UX, 3D Web',
+    value: 'DSA, MERN, AI/ML',
     icon:  'star',
   },
   {
     id:    'learning',
-    label: 'Current Learning',
-    value: 'MERN Stack, Next.js',
+    label: 'CGPA',
+    value: '8.55 (till 4th Sem)',
     icon:  'book',
   },
 ];
@@ -171,37 +175,37 @@ export const ABOUT_QUICK_FACTS = [
  */
 export const PROJECTS = [
   {
+    id:          'setu-ai',
+    title:       'Setu-AI',
+    description: 'Logistics intelligence platform for North East India (MMMUT Internal SIH 2026) featuring road-network and fleet management with segment risk scoring. Contributed to frontend UI, backend API integration, and resource management.',
+    tech:        ['Next.js', 'React', 'Node.js', 'Express', 'PostgreSQL (PostGIS)', 'Redis', 'FastAPI'],
+    github:      null,
+    live:        'https://setu-ai-frontend.vercel.app/',
+    status:      'FEATURED',
+    period:      'SIH 2026',
+    image:       null,
+  },
+  {
     id:          'hirehub',
     title:       'HireHub',
-    description: 'A futuristic hiring platform dashboard featuring candidate profile cards, hiring analytics, interview scheduling UI, and applicant tracking with a glowing cyber interface.',
-    tech:        ['React', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS', 'JWT'],
+    description: 'Job and internship portal where I led a 4-member team to build the frontend. Implemented protected routes and reusable UI for Dashboard, Smart Match, Resume Studio, and Career Copilot.',
+    tech:        ['React.js', 'Vite', 'Tailwind CSS', 'React Router', 'Axios'],
     github:      'https://github.com/abhi-9651/HIREHUB',
     live:        'https://hirehub-nova.vercel.app/',
     status:      'FEATURED',
+    period:      'June 2026',
     image:       '/images/projects/hirehub.png',
-    stars:       120, // Optional mock data, can be omitted if not wanted
   },
   {
-    id:          'rc-car',
-    title:       'RC Car Project',
-    description: 'A futuristic wireless robotic RC car with glowing circuitry, Bluetooth signals, embedded electronics, and holographic UI overlays.',
-    tech:        ['Arduino', 'C++', 'JavaScript', 'Bluetooth', 'Web Bluetooth API'],
-    github:      'https://github.com/abhijeet-kushwaha/rc-car',
-    live:        null,
-    status:      'FEATURED',
-    image:       '/images/projects/rc-car.png',
-    stars:       45,
-  },
-  {
-    id:          'splitwise-clone',
-    title:       'Splitwise Clone',
-    description: 'A premium mobile finance application UI featuring an expense dashboard, payment cards, group expense management, charts, and transaction history.',
-    tech:        ['React Native', 'Expo', 'Firebase', 'JavaScript'],
-    github:      'https://github.com/abhi-9651/First_Splitwise_Clone_App..git',
-    live:        null,
-    status:      'LIVE',
-    image:       '/images/projects/splitwise.png',
-    stars:       85,
+    id:          'edusmaraan',
+    title:       'EduSmaraan',
+    description: 'Curriculum activity and attendance app by Team AniBot. Ranked 17 of 118 teams in the MMMUT internal hackathon, qualifying for SIH 2025 national level. Handled research, UI finalization, video editing, and presentation.',
+    tech:        ['React', 'UI/UX', 'Research', 'Presentation'],
+    github:      null,
+    live:        'https://edusmaran.vercel.app/',
+    status:      'QUALIFIED',
+    period:      'SIH 2025',
+    image:       null,
   },
 ];
 
@@ -216,32 +220,67 @@ export const PROJECTS = [
  * @property {string} org      - Organizing body or institution
  * @property {string} year     - Year achieved
  * @property {string} description - Brief detail
- * @property {string} type     - 'hackathon' | 'certification' | 'contest' | 'award'
+ * @property {string} type     - 'hackathon' | 'certification' | 'contest' | 'award' | 'experience'
+ * @property {string} [link]   - Optional external profile/reference link
  */
 export const ACHIEVEMENTS = [
   {
-    id:          'sih',
-    title:       'Smart India Hackathon',
-    org:         'Government of India',
-    year:        '2024',
-    description: 'Selected and participated in the national-level Smart India Hackathon, developing innovative solutions for real-world problems.',
+    id:          'gryork',
+    title:       'TechPreneur Industrial Trainee',
+    org:         'Gryork Consultants Pvt. Ltd.',
+    year:        'June 2026',
+    description: 'Completed a 4-week offline industrial training focused on technology, entrepreneurship, and innovation.',
+    type:        'experience',
+  },
+  {
+    id:          'leetcode',
+    title:       'LeetCode — 312 Problems Solved',
+    org:         'Rating 1556 (Max 1589)',
+    year:        '2026',
+    description: 'Maintained a 184-day streak consistently solving data structures and algorithmic challenges.',
+    type:        'contest',
+    link:        'https://leetcode.com/u/Abhi9651/',
+  },
+  {
+    id:          'codechef',
+    title:       'CodeChef — 2-Star Coder',
+    org:         'Rating 1561 (Max 1618)',
+    year:        '2026',
+    description: 'Solved 455 competitive programming problems across 37 rated contests.',
+    type:        'contest',
+    link:        'https://www.codechef.com/users/abhi9651',
+  },
+  {
+    id:          'sih-2025',
+    title:       'Smart India Hackathon 2025 Qualifier',
+    org:         'MMMUT Internal Hackathon · Team AniBot',
+    year:        '2025',
+    description: 'Ranked 17 of 118 teams with EduSmaraan, qualifying for the SIH 2025 national level.',
     type:        'hackathon',
   },
   {
-    id:          'nptel',
-    title:       'NPTEL Elite Certificate',
-    org:         'NPTEL / IIT',
-    year:        '2024',
-    description: 'Achieved Elite status in NPTEL certification — top performer recognition for outstanding course performance.',
+    id:          'certifications',
+    title:       'Certifications & Problem Solving',
+    org:         'HackerRank & SAVE (IIT Kanpur)',
+    year:        '2025 – 2026',
+    description: 'HackerRank 5-star in C++ and JavaScript (Basic) certification; completed DSA by SAVE with IIT Kanpur.',
     type:        'certification',
   },
   {
-    id:          'coding-contest',
-    title:       'Inter-College Coding Contest',
-    org:         'MMMUT',
+    id:          'leadership-ngo',
+    title:       'Leadership & Community Service',
+    org:         'PW, Adi Yuvaan Foundation & IEEE',
+    year:        '2024 – Present',
+    description: 'Campus Ambassador (PW Channel Partner, MMMUT), Social Intern & Volunteer at Adi Yuvaan Foundation (80 hrs in 15 days), and Team Leader for Robokriti Workshop (TechSrijan 2024).',
+    type:        'award',
+  },
+  {
+    id:          'district-rank',
+    title:       'District Rank 6 — Intermediate (12th)',
+    org:         'UP Board · Gorakhpur District Topper List',
     year:        '2023',
-    description: 'Competitive programming achievement at the university level, demonstrating problem-solving abilities.',
-    type:        'contest',
+    description: 'Scored 93.8% in Intermediate (Mahatma Gandhi Intermediate College) and 93.8% in High School (CBSE, 2021).',
+    type:        'award',
   },
 ];
 
@@ -271,46 +310,49 @@ export const VIDEO_SCENES = {
  */
 export const SKILLS = [
   /* Programming Languages */
-  { id: 'js',      name: 'JavaScript',    category: 'Programming',  proficiency: 4, level: 'advanced',     description: 'Core web scripting language for dynamic interactions.', projects: 'EduSmaran, Splitwise Clone, RC Car Project' },
-  { id: 'c',       name: 'C',             category: 'Programming',  proficiency: 4, level: 'advanced',     description: 'Low-level procedural programming and system operations.', projects: 'Academic Projects' },
-  { id: 'cpp',     name: 'C++',           category: 'Programming',  proficiency: 3, level: 'intermediate', description: 'Object-oriented programming for high-performance applications.', projects: 'RC Car Project, Competitive Programming' },
-  { id: 'python',  name: 'Python',        category: 'Programming',  proficiency: 3, level: 'intermediate', description: 'Versatile language for scripting, data analysis, and backend.', projects: 'Academic Projects' },
+  { id: 'cpp',      name: 'C++',          category: 'Languages',    proficiency: 5, level: 'advanced',     description: 'Primary language for DSA and competitive programming (HackerRank 5-star).', projects: 'LeetCode, CodeChef' },
+  { id: 'c',        name: 'C',            category: 'Languages',    proficiency: 4, level: 'advanced',     description: 'Procedural programming, pointers, and low-level system fundamentals.', projects: 'Academic Coursework' },
+  { id: 'js',       name: 'JavaScript',   category: 'Languages',    proficiency: 4, level: 'advanced',     description: 'Modern ES6+ scripting for interactive web apps (HackerRank certified).', projects: 'Setu-AI, HireHub, EduSmaraan' },
+  { id: 'html',     name: 'HTML5',        category: 'Languages',    proficiency: 5, level: 'advanced',     description: 'Semantic markup for accessible and structured web interfaces.', projects: 'All Web Projects' },
+  { id: 'css',      name: 'CSS3',         category: 'Languages',    proficiency: 4, level: 'advanced',     description: 'Responsive layouts, animations, and modern UI styling.', projects: 'All Web Projects' },
+  { id: 'java',     name: 'Java (Basic)', category: 'Languages',    proficiency: 2, level: 'beginner',     description: 'Object-oriented fundamentals and basic Java programming.', projects: 'Coursework' },
 
-  /* Frontend */
-  { id: 'react',   name: 'React',         category: 'Frontend',     proficiency: 4, level: 'advanced',     description: 'Component-based UI library for building complex web applications.', projects: 'EduSmaran, Splitwise Clone, Project NOVA' },
-  { id: 'html',    name: 'HTML5',         category: 'Frontend',     proficiency: 5, level: 'advanced',     description: 'Semantic markup for accessible web structure.', projects: 'All Web Projects' },
-  { id: 'css',     name: 'CSS3',          category: 'Frontend',     proficiency: 4, level: 'advanced',     description: 'Styling language for responsive and modern web design.', projects: 'All Web Projects' },
-  { id: 'tailwind',name: 'Tailwind CSS',  category: 'Frontend',     proficiency: 4, level: 'advanced',     description: 'Utility-first CSS framework for rapid UI development.', projects: 'EduSmaran, Splitwise Clone, Project NOVA' },
-  { id: 'gsap',    name: 'GSAP',          category: 'Frontend',     proficiency: 3, level: 'intermediate', description: 'Robust animation library for cinematic web experiences.', projects: 'Project NOVA' },
+  /* Frontend & Frameworks */
+  { id: 'react',    name: 'React.js',     category: 'Frameworks',   proficiency: 4, level: 'advanced',     description: 'Component-driven UI development with hooks and protected routes.', projects: 'Setu-AI, HireHub, EduSmaraan' },
+  { id: 'nextjs',   name: 'Next.js',      category: 'Frameworks',   proficiency: 3, level: 'intermediate', description: 'React framework used for production frontend architecture.', projects: 'Setu-AI' },
+  { id: 'tailwind', name: 'Tailwind CSS', category: 'Frameworks',   proficiency: 4, level: 'advanced',     description: 'Utility-first CSS framework for clean, rapid UI engineering.', projects: 'HireHub, Project NOVA' },
+  { id: 'vite',     name: 'Vite',         category: 'Frameworks',   proficiency: 4, level: 'advanced',     description: 'Fast modern build tooling and dev server for React applications.', projects: 'HireHub, Project NOVA' },
+  { id: 'rn',       name: 'React Native', category: 'Frameworks',   proficiency: 2, level: 'learning',     description: 'Basic cross-platform mobile UI development with React.', projects: 'Mobile Learning' },
 
-  /* Backend */
-  { id: 'nodejs',  name: 'Node.js',       category: 'Backend',      proficiency: 3, level: 'intermediate', description: 'JavaScript runtime for scalable server-side applications.', projects: 'EduSmaran' },
-  { id: 'express', name: 'Express.js',    category: 'Backend',      proficiency: 3, level: 'intermediate', description: 'Minimalist web framework for Node.js RESTful APIs.', projects: 'EduSmaran' },
+  /* Backend & APIs */
+  { id: 'nodejs',   name: 'Node.js',      category: 'Backend',      proficiency: 3, level: 'intermediate', description: 'JavaScript runtime for backend APIs and service integration.', projects: 'Setu-AI' },
+  { id: 'express',  name: 'Express.js',   category: 'Backend',      proficiency: 3, level: 'intermediate', description: 'RESTful backend routing and middleware integration.', projects: 'Setu-AI' },
+  { id: 'fastapi',  name: 'FastAPI',      category: 'Backend',      proficiency: 3, level: 'intermediate', description: 'High-performance Python API framework used in team logistics stack.', projects: 'Setu-AI' },
 
-  /* Database */
-  { id: 'mongodb', name: 'MongoDB',       category: 'Database',     proficiency: 3, level: 'intermediate', description: 'NoSQL database for flexible and scalable data storage.', projects: 'EduSmaran' },
-  { id: 'firebase',name: 'Firebase',      category: 'Database',     proficiency: 3, level: 'intermediate', description: 'BaaS platform for real-time databases and authentication.', projects: 'Splitwise Clone' },
+  /* Databases */
+  { id: 'mysql',    name: 'MySQL',        category: 'Databases',    proficiency: 4, level: 'intermediate', description: 'Relational schema design, SQL querying, and DBMS concepts.', projects: 'Core Database Skill' },
+  { id: 'postgres', name: 'PostgreSQL',   category: 'Databases',    proficiency: 3, level: 'intermediate', description: 'Relational database with PostGIS spatial support for road networks.', projects: 'Setu-AI' },
+  { id: 'redis',    name: 'Redis',        category: 'Databases',    proficiency: 3, level: 'intermediate', description: 'In-memory caching and fast data access layer.', projects: 'Setu-AI' },
 
-  /* Tools */
-  { id: 'git',     name: 'Git',           category: 'Tools',        proficiency: 4, level: 'advanced',     description: 'Distributed version control for collaborative development.', projects: 'All Projects' },
-  { id: 'github',  name: 'GitHub',        category: 'Tools',        proficiency: 4, level: 'advanced',     description: 'Cloud platform for hosting and managing Git repositories.', projects: 'All Projects' },
-  { id: 'vscode',  name: 'VS Code',       category: 'Tools',        proficiency: 5, level: 'advanced',     description: 'Primary IDE equipped with productivity-enhancing extensions.', projects: 'All Projects' },
-  { id: 'arduino', name: 'Arduino',       category: 'Tools',        proficiency: 3, level: 'intermediate', description: 'Open-source electronics platform for hardware prototyping.', projects: 'RC Car Project' },
+  /* Developer Tools */
+  { id: 'git',      name: 'Git',          category: 'Tools',        proficiency: 4, level: 'advanced',     description: 'Version control and collaborative branching workflows.', projects: 'All Projects' },
+  { id: 'github',   name: 'GitHub',       category: 'Tools',        proficiency: 4, level: 'advanced',     description: 'Code hosting, pull requests, and team project management.', projects: 'All Projects' },
+  { id: 'vscode',   name: 'VS Code',      category: 'Tools',        proficiency: 5, level: 'advanced',     description: 'Primary editor configured for fast full-stack development.', projects: 'All Projects' },
 
-  /* Currently Learning */
-  { id: 'ts',      name: 'TypeScript',    category: 'Learning',     proficiency: 2, level: 'learning',     description: 'Strongly typed superset of JavaScript for robust code.', projects: 'Learning' },
-  { id: 'nextjs',  name: 'Next.js',       category: 'Learning',     proficiency: 2, level: 'learning',     description: 'React framework for SSR and production-grade applications.', projects: 'Learning' },
-  { id: 'threejs', name: 'Three.js',      category: 'Learning',     proficiency: 1, level: 'learning',     description: 'JavaScript 3D library for rendering interactive graphics.', projects: 'Project NOVA (Technology Sphere)' },
+  /* Core CS & AI/ML */
+  { id: 'dsa',      name: 'DSA & CP',     category: 'Core CS & AI', proficiency: 4, level: 'advanced',     description: '760+ problems solved across LeetCode & CodeChef; SAVE (IIT Kanpur).', projects: 'LeetCode, CodeChef' },
+  { id: 'cs-core',  name: 'OS, CN, DBMS', category: 'Core CS & AI', proficiency: 4, level: 'intermediate', description: 'Coursework: OOP, COA, Operating Systems, Computer Networks, Compiler Design.', projects: 'B.Tech CSE' },
+  { id: 'aiml',     name: 'ML & DL',      category: 'Core CS & AI', proficiency: 2, level: 'learning',     description: 'Coursework and area of interest in Machine Learning & Deep Learning.', projects: 'Area of Interest' },
 ];
 
 /**
  * Ordered skill categories for tab/filter display.
  */
 export const SKILL_CATEGORIES = [
-  'Programming',
-  'Frontend',
+  'Languages',
+  'Frameworks',
   'Backend',
-  'Database',
+  'Databases',
   'Tools',
-  'Learning',
+  'Core CS & AI',
 ];

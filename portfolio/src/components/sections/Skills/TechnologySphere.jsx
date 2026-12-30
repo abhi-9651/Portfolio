@@ -4,9 +4,10 @@ import { Html, PointMaterial, Points } from '@react-three/drei';
 import * as THREE from 'three';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  SiReact, SiNextdotjs, SiJavascript, SiTypescript, SiNodedotjs, 
-  SiExpress, SiMongodb, SiTailwindcss, SiGreensock, SiFramer, 
-  SiGit, SiGithub, SiHtml5, SiCss, SiCplusplus, SiPython
+  SiReact, SiNextdotjs, SiJavascript, SiNodedotjs, 
+  SiExpress, SiTailwindcss, SiVite, SiFastapi,
+  SiGit, SiGithub, SiHtml5, SiCss, SiC, SiCplusplus,
+  SiMysql, SiPostgresql, SiRedis, SiOpenjdk
 } from 'react-icons/si';
 
 import { SKILLS } from '../../../constants/config';
@@ -14,11 +15,12 @@ import { GlassCard } from '../../ui';
 
 // Map icon names to components
 const iconMap = {
-  'React': SiReact, 'Next.js': SiNextdotjs, 'JavaScript': SiJavascript,
-  'TypeScript': SiTypescript, 'Node.js': SiNodedotjs, 'Express.js': SiExpress,
-  'MongoDB': SiMongodb, 'Tailwind CSS': SiTailwindcss, 'GSAP': SiGreensock,
-  'Framer Motion': SiFramer, 'Git': SiGit, 'GitHub': SiGithub,
-  'HTML5': SiHtml5, 'CSS3': SiCss, 'C++': SiCplusplus, 'Python': SiPython
+  'React.js': SiReact, 'React Native': SiReact, 'Next.js': SiNextdotjs,
+  'JavaScript': SiJavascript, 'Node.js': SiNodedotjs, 'Express.js': SiExpress,
+  'Tailwind CSS': SiTailwindcss, 'Vite': SiVite, 'FastAPI': SiFastapi,
+  'Git': SiGit, 'GitHub': SiGithub, 'HTML5': SiHtml5, 'CSS3': SiCss,
+  'C': SiC, 'C++': SiCplusplus, 'MySQL': SiMysql, 'PostgreSQL': SiPostgresql,
+  'Redis': SiRedis, 'Java (Basic)': SiOpenjdk,
 };
 
 // Generate random points on a sphere using Fibonacci lattice for even distribution
@@ -165,7 +167,7 @@ function SphereContent({ hoveredTech, setHoveredTech }) {
   
   // Select top technologies for the sphere (limit to 16 for even distribution and performance)
   const displaySkills = useMemo(() => {
-    return SKILLS.filter(s => iconMap[s.name] || s.name === 'C++' || s.name === 'Python').slice(0, 16);
+    return SKILLS.filter(s => iconMap[s.name]).slice(0, 16);
   }, []);
 
   const handleNodeClick = (position) => {
@@ -300,7 +302,7 @@ export default function TechnologySphere() {
   }, []);
 
   const displaySkills = useMemo(() => {
-    return SKILLS.filter(s => iconMap[s.name] || s.name === 'C++' || s.name === 'Python').slice(0, 16);
+    return SKILLS.filter(s => iconMap[s.name]).slice(0, 16);
   }, []);
 
   if (isMobile) {

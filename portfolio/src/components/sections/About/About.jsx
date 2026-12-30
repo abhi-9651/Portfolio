@@ -95,7 +95,7 @@ export default function About() {
               num="02" 
               title="Learning Journey" 
               icon={FiCpu}
-              text="Transitioned from terminal scripts to visual interfaces. Mastered the MERN stack (React, Node, Express, MongoDB) and embraced GSAP for modern, fluid UI development." 
+              text="Transitioned from terminal scripts to modern full-stack web apps. Built interfaces with React, Next.js, and Tailwind CSS alongside Node.js, Express, PostgreSQL, MySQL, Redis, and FastAPI." 
             />
             <StoryCard 
               num="03" 
@@ -121,7 +121,7 @@ export default function About() {
                 {/* Connecting Line */}
                 <div className="absolute top-1/2 left-0 right-0 h-px bg-border-primary/50 -translate-y-1/2 z-0" />
                 
-                {['C++', 'DSA', 'MERN', 'AI'].map((step, i) => (
+                {['C++', 'DSA', 'FULL STACK', 'AI/ML'].map((step, i) => (
                   <motion.div 
                     key={step}
                     initial={{ opacity: 0, scale: 0 }}
@@ -140,10 +140,10 @@ export default function About() {
             {/* 2. Interactive Statistics */}
             <div className="grid grid-cols-2 gap-4">
               {[
-                { label: 'Projects Built', value: 15, suffix: '+' },
-                { label: 'DSA Problems', value: 300, suffix: '+' },
-                { label: 'Tech Stack', value: 12, suffix: '' },
-                { label: 'Hackathons', value: 3, suffix: '' },
+                { label: 'Problems Solved', value: 760, suffix: '+' },
+                { label: 'LC Day Streak', value: 184, suffix: '' },
+                { label: 'CC Contests', value: 37, suffix: '' },
+                { label: 'Volunteer Hours', value: 80, suffix: 'h' },
               ].map((stat, i) => (
                 <div key={stat.label} className="p-5 rounded-2xl bg-surface/40 border border-border-primary/20 flex flex-col items-center justify-center text-center group hover:bg-surface-alt/50 transition-colors">
                   <div className="font-display font-bold text-3xl text-primary mb-1">
@@ -170,17 +170,17 @@ export default function About() {
                 <div>
                   <div className="font-mono text-[10px] text-text-disabled uppercase tracking-widest mb-2 border-b border-white/10 pb-1">Learning</div>
                   <ul className="font-mono text-xs text-text-secondary space-y-1">
-                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> Next.js</li>
-                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> TypeScript</li>
-                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> System Design</li>
+                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> AI / ML</li>
+                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> Deep Learning</li>
+                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> React Native</li>
                   </ul>
                 </div>
                 <div>
                   <div className="font-mono text-[10px] text-text-disabled uppercase tracking-widest mb-2 border-b border-white/10 pb-1">Building</div>
                   <ul className="font-mono text-xs text-text-secondary space-y-1">
+                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> Setu-AI</li>
                     <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> HireHub</li>
-                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> Project NOVA</li>
-                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> LeetCode</li>
+                    <li className="flex items-center gap-2"><span className="text-primary">{'>'}</span> EduSmaraan</li>
                   </ul>
                 </div>
               </div>
